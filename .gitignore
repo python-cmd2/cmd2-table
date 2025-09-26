@@ -212,3 +212,6 @@ package-lock.json
 
 # macOS
 .DS_Store
+
+# VSCode
+.vscode
