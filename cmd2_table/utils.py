@@ -3,7 +3,9 @@
 import collections
 from enum import Enum
 
-from . import ansi, constants
+from cmd2_ansi import ansi
+
+from . import constants
 
 
 def _remove_overridden_styles(styles_to_parse: list[str]) -> list[str]:

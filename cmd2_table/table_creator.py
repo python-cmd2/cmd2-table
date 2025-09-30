@@ -7,23 +7,15 @@ There are already implemented and ready-to-use examples of this below TableCreat
 
 import copy
 import io
-from collections import (
-    deque,
-)
+from collections import deque
 from collections.abc import Sequence
-from enum import (
-    Enum,
-)
-from typing import (
-    Any,
-)
+from enum import Enum
+from typing import Any
 
-from wcwidth import (  # type: ignore[import]
-    wcwidth,
-)
+from cmd2_ansi import ansi
+from wcwidth import wcwidth
 
 from . import (
-    ansi,
     constants,
     utils,
 )

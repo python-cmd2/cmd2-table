@@ -5,16 +5,14 @@ import functools
 import sys
 from typing import Any
 
+from cmd2_ansi import EightBitBg, EightBitFg, Fg, ansi
+
 from cmd2_table import (
     AlternatingTable,
     BorderedTable,
     Column,
-    EightBitBg,
-    EightBitFg,
-    Fg,
     HorizontalAlignment,
     SimpleTable,
-    ansi,
 )
 
 # Text styles used in the tables

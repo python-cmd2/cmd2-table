@@ -1,19 +1,16 @@
 """Unit testing for cmd2/table_creator.py module"""
 
 import pytest
+from cmd2_ansi import Bg, Fg, TextStyle, ansi
 
 from cmd2_table import (
     AlternatingTable,
-    Bg,
     BorderedTable,
     Column,
-    Fg,
     HorizontalAlignment,
     SimpleTable,
     TableCreator,
-    TextStyle,
     VerticalAlignment,
-    ansi,
 )
 
 # Turn off black formatting for entire file so multiline strings
